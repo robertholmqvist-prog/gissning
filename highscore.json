@@ -1,14 +1,22 @@
 [
     {
-        "namn": "grigic",
-        "gissningar": 4
+        "namn": "Robert",
+        "gissningar": 4,
+        "nivå": "lätt"
     },
     {
-        "namn": "kkk",
-        "gissningar": 4
+        "namn": "Robert",
+        "gissningar": 4,
+        "nivå": "lätt"
     },
     {
-        "namn": "mac",
-        "gissningar": 2
+        "namn": "Max",
+        "gissningar": 5,
+        "nivå": "lätt"
+    },
+    {
+        "namn": "Robert",
+        "gissningar": 2,
+        "nivå": "lätt"
     }
 ]
